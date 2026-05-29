@@ -1,4 +1,6 @@
 import { loadHTML } from '../utils/helpers.js';
+import { getCharacters } from '../services/api.js';
+import { characterCard } from '../components/characterCard.js';
 
 
 const API_URL = 'https://rickandmortyapi.com';
@@ -29,4 +31,5 @@ function renderizarEpisodios(episodios) {
 }
 
 cargarEpisodios();
+
 
